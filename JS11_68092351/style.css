@@ -1,0 +1,75 @@
+
+  body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* จัดกลางแนวนอน */
+    align-items: center;     /* จัดกลางแนวตั้ง */
+    min-height: 100vh;       /* ความสูงเต็มจอ */
+    background-color: #a2d9a2; /* สีเขียวพื้นหลังเริ่มต้น */
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px; /* ขยายให้กว้างขึ้นเล็กน้อยเพื่อให้รูป 4 รูปวางเรียงกันได้พอดี */
+    padding: 20px;
+    text-align: center; /* ให้ตัวหนังสือทั้งหมดอยู่กลาง */
+}
+
+.image-grid {
+    display: flex;
+    gap: 15px;
+    justify-content: center; /* จัดกลุ่มรูปให้อยู่กลาง */
+    flex-wrap: wrap; 
+    margin: 20px 0;
+}
+
+.image-grid img {
+    width: 220px; /* กำหนดขนาดตายตัวเล็กน้อยให้เท่ากันทุกรูป */
+    height: 150px; /* กำหนดความสูงให้เท่ากันจะดูเป็นระเบียบมาก */
+    object-fit: cover; /* ป้องกันรูปเบี้ยว */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+    /* 4. ปรับกลุ่มปุ่มให้จัดกึ่งกลาง */
+    .workshop-11 {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    /* 5. ตกแต่งปุ่ม (ปรับ padding ให้เล็กลงเหมือนใน Assignment หน้า 3) */
+    button {
+        padding: 8px 16px; /* ขนาดปุ่มกะทัดรัดขึ้น */
+        font-size: 15px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+        font-weight: bold; /* ให้ตัวหนังสือหนาขึ้น */
+    }
+
+    /* สีปุ่มตามโจทย์ Assignment 11 */
+    .btn-red {
+        background-color: #ff9999;
+        color: white; 
+    }
+
+    .btn-green {
+        background-color: #99d999;
+        color: white;
+    }
+
+    .btn-blue {
+        background-color: #3399ff;
+        color: white;
+    }
+
+    /* Hover effect */
+    button:hover {
+        opacity: 0.8;
+        transform: scale(1.05); 
+    }
